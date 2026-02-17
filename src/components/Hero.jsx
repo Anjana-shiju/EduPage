@@ -53,9 +53,9 @@ const Hero = () => {
         </div>
 
         {/* Right Image Section with BADGE ALIGNMENT */}
-        <div className="relative flex-shrink-0 flex items-center justify-center order-1 md:order-2 w-full md:w-auto mt-10 md:mt-0">
-          <div className="relative w-[300px] h-[240px] md:w-[550px] md:h-[400px]">
-            
+        <div className="relative flex-shrink-0 flex items-center justify-center order-2 md:order-2 w-full md:w-auto mt-10 md:mt-0">
+          <div className="relative w-[300px] h-[240px] md:w-[550px] md:h-[400px]">
+            
             {/* 1. Live Classes Badge (Overlapping top-left corner) */}
             <div className="absolute -top-4 -left-4 md:-top-2 md:-left-5   rounded-[10px] bg-white text-slate-800 px-6 py-3  text-[10px] md:text-xs font-bold shadow-2xl z-15 flex items-center gap-2 border border-white/50">
               <span className="w-2 h-2 bg-green-500 rounded-full animate-pulse"></span>
