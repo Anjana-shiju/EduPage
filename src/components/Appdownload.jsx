@@ -88,7 +88,7 @@ const AppSection = () => {
           </div>
 
           {/* Floating Figma Elements */}
-          <div className="absolute -top-10 -right-15 bg-[#FACC15] p-2 rounded-full shadow-lg border-2 border-transparent">
+          <div className="absolute -top-12 -right-15 bg-[#FACC15] p-2 rounded-full shadow-lg border-2 border-transparent">
              <StarIcon />
           </div>
           {/* Green Download Icon: Bottom Left with small offset */}

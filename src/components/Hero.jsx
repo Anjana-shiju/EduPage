@@ -13,10 +13,10 @@ const Hero = () => {
       <div className="max-w-[1216px] w-full px-6 py-12 md:py-0 flex flex-col md:flex-row items-center gap-10 md:gap-12">
         
         {/* Left Content Area */}
-        <div className="flex-1 space-y-6 text-center md:text-left order-2 md:order-1">
+        <div className="flex-1 space-y-3 text-center md:text-left order-2 md:order-1">
           <h1 className="text-3xl md:text-6xl font-bold leading-tight">
             Master Your <br />
-            <span className="text-[#00BCD4]">Academic Goals</span> <br />
+            <span className="text-[#017CBA]">Academic Goals</span> <br />
             with Expert Guidance
           </h1>
           
