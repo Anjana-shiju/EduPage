@@ -1,0 +1,16 @@
+@import "tailwindcss";
+
+/* Vite-inte default padding-um max-width-um reset cheyyunnu */
+#root {
+  width: 100%;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  background-color: #ffffff; /* White background nirbandhamanu */
+}
+
+/* Default button styles Tailwind classes-ine interfere cheyyathirikkan */
